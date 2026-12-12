@@ -14,7 +14,6 @@ import { PROFILE } from '../../data/portfolio.data';
         <h2 class="hero__subtitle fade-up" style="--d: 200ms">
           <span class="gradient-text">{{ profile.role }}</span>
         </h2>
-        <p class="hero__tagline fade-up" style="--d: 300ms">{{ profile.tagline }}</p>
 
         <div class="hero__cta fade-up" style="--d: 400ms">
           <a href="#projects" class="btn">View my work</a>
