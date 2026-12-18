@@ -22,7 +22,7 @@ export const PROFILE = {
   email: 'andrew.simmons.dev@gmail.com',
   github: 'https://github.com/andrewsimmons077-rgb',
   linkedin: 'https://www.linkedin.com/in/andrew-simmons-a75574363/',
-  resumeUrl: '/full-stack-resume.pdf',
+  resumeUrl: '/Andrew_Simmons_Resume.docx',
   about: [
     'With a foundation in front-end and full-stack technologies, I work with HTML, CSS, JavaScript, TypeScript, React, and Angular. I also hold certifications in full-stack development and C#, which have helped me develop a solid understanding of both client-side and server-side concepts. My approach to development centers on careful planning—I prefer to thoroughly map out a project’s structure and requirements before writing code, which helps me build cleaner, more maintainable solutions.',
     "Although I’m early in my professional journey and currently gaining experience outside of tech, I actively apply my skills through personal web development projects. I’m committed to growing as a developer and am looking for opportunities to contribute to real-world applications while continuing to expand my technical foundation.",
